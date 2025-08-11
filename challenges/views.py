@@ -5,5 +5,8 @@ from django.http import HttpResponse
 
 
 def index(request):
-
     return HttpResponse("this works!!!")
+
+
+def february(request):
+    return HttpResponse("This is February's challenge!")
